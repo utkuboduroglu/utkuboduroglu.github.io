@@ -6,7 +6,7 @@
   link: /about.html
 - name: Blog
   id: blog
-  link: /blog.html
+  link: /blog/
 - name: Webrings
   id: webrings
   link: /webrings.html
