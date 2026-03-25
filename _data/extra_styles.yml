@@ -1,3 +1,5 @@
 - page: index
   url: /
   links: [ index.css ]
+- layout: post
+  links: [ post.css ]

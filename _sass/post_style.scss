@@ -1,0 +1,16 @@
+h1.post-title {
+    margin-bottom: 0.25rem;
+}
+
+.figure-30-left {
+    max-width: 30%;
+    align-content: center;
+    float: left;
+}
+
+@media (max-width: 430px) {
+    .figure-30-left {
+	max-width: 100%;
+	float: none;
+    }
+}

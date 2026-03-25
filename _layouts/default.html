@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ page.title }}</title>
-    <link rel="stylesheet" href="/assets/css/styles.css">
-    <link rel="stylesheet" href="/assets/css/katex.min.css">
+    <link rel="stylesheet" href="{{ 'assets/css/styles.css' | absolute_url }}">
+    <link rel="stylesheet" href="{{ 'assets/css/katex.min.css' | absolute_url }}">
     <!-- there probably is a better way of checking this... -->
     {% for sheet in site.data.extra_styles %}
-        {% if page.url == sheet.url %}
+        {% if page.url == sheet.url or page.layout == sheet.layout %}
             {% for stylesheet in sheet.links %}
-    <link rel="stylesheet" href="/assets/css/{{stylesheet}}">
+    <link rel="stylesheet" href="{{ 'assets/css/' | append: stylesheet | absolute_url }}">
             {% endfor %}
         {% endif %}
     {% endfor %}

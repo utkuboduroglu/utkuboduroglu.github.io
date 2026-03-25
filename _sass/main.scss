@@ -91,7 +91,9 @@ body {
 
 @media (max-width: 430px) {
   .page-nav nav {
-    flex-direction: column;
+      flex-direction: column;
+      display: grid;
+      grid-template-areas: "a a";
   }
 
   body {
@@ -101,6 +103,7 @@ body {
   .page-body {
       border: unset;
   }
+  
 }
 
 .page-container {
@@ -132,12 +135,12 @@ code {
     font-size: .8rem;
 }
 
-/* this might suck for inline verbatim... */
-[class^="language"] {
-    justify-content: center;
-}
+// /* this might suck for inline verbatim... */
+// [class^="language"] {
+//     justify-content: center;
+// }
 
-.highlight pre {
+.Highlight pre {
     white-space: pre-wrap;
     /* margin: 20px; */
     width: fit-content;
@@ -169,4 +172,23 @@ blockquote {
 
 figcaption {
     font-size: 70%;
+}
+
+figcaption.fig-attrib {
+    font-size: 55%;
+}
+
+figure img {
+    max-width: 100%;
+}
+
+.highlight {
+    // todo on color but overflow-x on pre
+    // was exactly what was needed
+    background: lightgray;
+    border-radius: 5px;
+}
+
+.highlight pre {
+    overflow-x: auto;
 }

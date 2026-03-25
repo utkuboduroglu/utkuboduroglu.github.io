@@ -1,3 +1,9 @@
 plugins:
   - jektex
+  - jekyll-feed
+  - jekyll-archives
+  - jekyll-paginate
+
+kramdown:
+  input: kramdown
 
