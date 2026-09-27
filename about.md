@@ -9,7 +9,9 @@ Hey there! I'm Utku, a Master's student in the [Technical University
 of Munich](https://tum.de){:target="_blank" :rel="noopener
 noreferrer"}, working on Higher Category Theory.  I'm specifically
 interested in the intersection of category theory with programming,
-though this is not what my thesis is about.
+though this is not what my thesis is about (you can access [my
+Master's thesis here!]({{ '/assets/misc/utku-masters-thesis.pdf' |
+absolute_url }})).
 
 You can visit my [Git
 page](https://git.disroot.org/utkuboduroglu){:target="_blank"
