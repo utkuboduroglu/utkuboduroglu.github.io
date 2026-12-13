@@ -35,15 +35,16 @@ writing their theses.  I will be adding significant changes to the
 content over the coming weeks, so keep an eye out for that.
 
 I've spent the past year of my life working on and writing a Master's
-thesis for my Mathematics degree at TUM.  You can check it out here.
+thesis for my Mathematics degree at TUM.  You can [check it out
+here]({{ '/assets/misc/utku-masters-thesis.pdf' | absolute_url }}).
 Instead of talking about the math in that document, I want to give
 details on the project management process, starting from scratch and
 coming up with a finalized document, and how some specific tools I've
 used helped me out immensely throughout the process.  Specifically, I
 want to talk about some of the more capricious aspects of typesetting
-in LaTeX, how `git` is an amazing tool and helps developing *anything in
-plaintext* immensely, and some of the typesetting "strategies" you can
-get away with that you couldn't otherwise.
+in LaTeX, how `git` is an amazing tool and helps developing *anything
+in plaintext* immensely, and some of the typesetting "strategies" you
+can get away with that you couldn't otherwise.
 
 Before we begin, I'd like to point out one thing in particular: the
 correct tool for typesetting and producing a document in LaTeX is *the
