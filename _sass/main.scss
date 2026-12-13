@@ -54,7 +54,7 @@ body {
     margin: 0 auto;
     padding: 15px 30px;
     font-family: "Gentium Book", "Noto Serif", serif;
-    font-size: 1.2em;
+    font-size: 1.1em;
     background: var(--main-bg-color);
     color: var(--main-fg-color);
 }
@@ -185,10 +185,12 @@ figure img {
 .highlight {
     // todo on color but overflow-x on pre
     // was exactly what was needed
-    background: lightgray;
+    // background: lightgray;
     border-radius: 5px;
 }
 
 .highlight pre {
     overflow-x: auto;
+    border: .1em solid darkgray;
+    padding: .3em .5em;
 }
