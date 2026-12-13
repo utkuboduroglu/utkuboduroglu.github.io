@@ -93,18 +93,19 @@ able to install [emacs](https://www.gnu.org/software/emacs/) and [git](https://g
 Usually, you would do this through a package manager in your OS, such
 as `apt` for Debian-based systems, `pacman` or `pamac` for Arch-based ones
 etc.  If all else fails, you can build both programs from source by
-downloading the source code from the links above[<sup>1</sup>].  If one prefers,
+downloading the source code from the links above[^1].  If one prefers,
 there are GUI frontends for `git` which make the process of learning and
 using git more straightforward, though if you take my advice, I would
 highly recommend you use the `magit` package for emacs which lets you
 use git from emacs.  It's an amazing package that I can't recommend
 enough.
 
-[<sup>1</sup>]: [This post](https://opensource.com/article/21/11/compiling-code) is a nice jumping off point for building from source.
-Note that it is obviously simplified to show the basic use cases, but
-most commonly the most you need to do is run some prebuild step (such
-as calling `./configure` or running some build tool such as GNU Make,
-CMake, Ninja etc.).
+[^1]: [This post](https://opensource.com/article/21/11/compiling-code)
+    is a nice jumping off point for building from source.  Note that
+    it is obviously simplified to show the basic use cases, but most
+    commonly the most you need to do is run some prebuild step (such
+    as calling `./configure` or running some build tool such as GNU
+    Make, CMake, Ninja etc.).
 
 I would recommend playing along with both programs after installing.
 Git is notoriously confusing the first time you get to use it, so
